@@ -7,7 +7,6 @@ Windows Forms ile yazılmış, Flappy Bird benzeri basit bir masaüstü oyunu.
 Kuşu zıplatarak boruların arasından geçmeye çalışırsın, her geçişte skor artar.
 
 
-
 \## Ekran Görüntüleri
 
 
