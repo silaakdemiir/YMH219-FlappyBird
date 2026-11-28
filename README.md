@@ -98,5 +98,5 @@ Kuşu zıplatarak boruların arasından geçmeye çalışırsın, her geçişte 
 
 
 
-Sıla Akdemir - Öğrenci No: 260541319
+Ad Soyad - Öğrenci No: 00000000
 
