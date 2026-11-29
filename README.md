@@ -46,6 +46,6 @@ Kuşu zıplatarak boruların arasından geçmeye çalışırsın, her geçişte 
 - Ses efekti yok
 - Zorluk seviyesi seçimi yok
 
-## Geliştirici
+## Öğrenci
 
 Sıla Akdemir - Öğrenci No: 260541319
